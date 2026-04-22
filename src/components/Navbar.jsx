@@ -20,7 +20,7 @@ export default function Navbar() {
     <nav style={s.nav}>
       <div style={s.brand}>
         <span style={s.logo}>Z</span>
-        <span style={s.brandText}>Zorvyn <em style={s.brandSub}>Finance</em></span>
+        <span style={s.brandText}>Finance <em style={s.brandSub}>Dashboard</em></span>
       </div>
 
       <div style={s.links}>

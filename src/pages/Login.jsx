@@ -29,7 +29,7 @@ export default function Login() {
         <div style={s.brand}>
           <span style={s.logo}>Z</span>
           <div>
-            <div style={s.brandName}>Zorvyn Finance</div>
+            <div style={s.brandName}> Finance Dashboard</div>
             <div style={s.brandTagline}>Capital Intelligence Platform</div>
           </div>
         </div>
